@@ -1,0 +1,64 @@
+#reviewForm,
+#reviews {
+  max-width: 650px;
+  margin-top: 16px;
+}
+
+#reviewForm,
+#reviews li {
+  padding: 20px;
+  background-color: white;
+  border: 1px solid #dbe5ef;
+  border-radius: 10px;
+}
+
+#reviewForm label {
+  display: block;
+  margin: 12px 0 6px;
+  font-weight: 600;
+}
+
+#reviewForm select,
+#reviewForm input,
+#reviewForm textarea {
+  width: 100%;
+  box-sizing: border-box;
+  padding: 10px;
+  border: 1px solid #a9bbcc;
+  border-radius: 6px;
+  font: inherit;
+}
+
+#reviewForm textarea {
+  resize: vertical;
+}
+
+#reviewForm button {
+  margin-top: 16px;
+}
+
+#reviews {
+  padding: 0;
+  list-style: none;
+}
+
+#reviews li {
+  margin-bottom: 12px;
+  overflow-wrap: anywhere;
+}
+
+#reviews p {
+  margin-bottom: 8px;
+}
+
+#reviews a {
+  color: #165b8c;
+}
+
+#message:not(:empty) {
+  max-width: 650px;
+  margin-top: 12px;
+  padding: 10px 12px;
+  background-color: #eaf3fa;
+  border-radius: 6px;
+}
