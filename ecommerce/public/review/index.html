@@ -1,0 +1,35 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Reviews | HydroMax Shop</title>
+  <link rel="stylesheet" href="/product/retrieve/style.css">
+</head>
+<body>
+  <nav class="navbar">
+    <a class="nav-link" href="/product/retrieve/">Products</a>
+    <a class="nav-link" href="/review/retrieve/all/">My Reviews</a>
+    <a class="nav-link" href="/review/create/">Write a Review</a>
+  </nav>
+  <main class="main-content">
+    <h1 id="title">Reviews</h1>
+    <p id="message" role="status"></p>
+    <ul id="reviews"></ul>
+    <form id="reviewForm" hidden>
+      <div id="productField">
+        <label for="product">Product</label>
+        <select id="product" required></select>
+      </div>
+      <div id="reviewFields">
+        <label for="rating">Rating</label>
+        <input id="rating" type="number" min="1" max="5" required>
+        <label for="reviewText">Review</label>
+        <textarea id="reviewText" rows="4" required></textarea>
+      </div>
+      <button id="save" type="submit">Save review</button>
+    </form>
+  </main>
+  <script src="/review/reviewPage.js"></script>
+</body>
+</html>
