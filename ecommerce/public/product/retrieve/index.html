@@ -33,6 +33,9 @@
   <!-- Main Content -->
   <main class="main-content">
 
+    <section id="productDiscussion" hidden></section>
+    <section id="productListing">
+
     <!-- Search & Filter Bar -->
     <div class="filter-bar">
       <input type="text" id="searchInput" placeholder="🔍  Search products..." class="search-input" oninput="filterProducts()"/>
@@ -78,13 +81,14 @@
       <div class="product-card skeleton"></div>
       <div class="product-card skeleton"></div>
     </div>
-
+    </section>
   </main>
 
   <footer class="footer">
     <p>© 2025 HydroMax Shop · ST0525 Database Systems CA1</p>
   </footer>
 
+  <script src="/product/retrieve/discussion.js"></script>
   <script src="/product/retrieve/script.js"></script>
 </body>
 </html>

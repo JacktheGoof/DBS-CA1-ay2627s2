@@ -9,7 +9,12 @@ document.addEventListener("DOMContentLoaded", () => {
     window.location.href = "/auth/login";
     return;
   }
-  loadProducts();
+  const productId = new URLSearchParams(window.location.search).get("id");
+  if (productId) {
+    loadProductDiscussion(productId);
+  } else {
+    loadProducts();
+  }
 });
 
 // =============================================================
@@ -88,6 +93,7 @@ function renderProducts(products) {
           <button class="btn-review" onclick="goToReview(${p.id}, '${encodeURIComponent(p.name)}')">
             ✍️ Write a Review
           </button>
+          <a class="view-reviews" href="/product/retrieve/?id=${p.id}">View reviews</a>
         </div>
       </div>`;
   }).join("");

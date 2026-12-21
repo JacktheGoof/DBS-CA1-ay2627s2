@@ -319,3 +319,57 @@ body {
 
 .no-results-icon { font-size: 3rem; margin-bottom: 12px; }
 .no-results h3 { font-size: 1.1rem; margin-bottom: 6px; color: #555; }
+
+.view-reviews {
+  display: inline-block;
+  margin-top: 10px;
+  color: #165b8c;
+  font-weight: 600;
+}
+
+#productDiscussion article {
+  max-width: 700px;
+  margin: 14px 0;
+  padding: 18px;
+  background: white;
+  border: 1px solid #dbe5ef;
+  border-radius: 10px;
+}
+
+#productDiscussion h1,
+#productDiscussion h2,
+#productDiscussion h4,
+#productDiscussion p {
+  margin: 8px 0;
+  overflow-wrap: anywhere;
+}
+
+#productDiscussion ul {
+  list-style: none;
+  padding-left: 14px;
+}
+
+#productDiscussion li {
+  margin: 10px 0;
+  padding-left: 12px;
+  border-left: 2px solid #dbe5ef;
+}
+
+#productDiscussion textarea {
+  display: block;
+  width: 100%;
+  padding: 8px;
+  border: 1px solid #a9bbcc;
+  border-radius: 6px;
+  font: inherit;
+}
+
+#productDiscussion button {
+  margin: 6px 6px 3px 0;
+  padding: 6px 12px;
+  color: white;
+  background: #165b8c;
+  border: 0;
+  border-radius: 6px;
+  cursor: pointer;
+}
