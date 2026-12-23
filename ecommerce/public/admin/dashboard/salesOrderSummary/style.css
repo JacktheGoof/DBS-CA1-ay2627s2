@@ -487,3 +487,19 @@ body {
   .filter-grid { grid-template-columns: 1fr; }
   .dashboard-main { padding: 16px; }
 }
+
+.message.info {
+  background: #eaf3fa;
+  color: #165b8c;
+  border: 1px solid #dbe5ef;
+}
+
+.data-table .amount-cell {
+  text-align: right;
+  white-space: nowrap;
+}
+
+#exportButton:disabled {
+  opacity: 0.55;
+  cursor: not-allowed;
+}

@@ -4,7 +4,7 @@
   <meta charset="UTF-8"/>
   <meta name="viewport" content="width=device-width, initial-scale=1.0"/>
   <title>Admin Dashboard – HydroMax Shop</title>
-  <link rel="stylesheet" href="style.css"/>
+  <link rel="stylesheet" href="/admin/dashboard/salesOrderSummary/style.css">
 </head>
 <body>
 
@@ -59,7 +59,7 @@
           <p class="page-subtitle">Filter, sort and analyse sales data across all orders</p>
         </div>
         <div class="title-actions">
-          <button class="btn-export" onclick="exportCSV()">⬇ Export CSV</button>
+          <button id="exportButton" class="btn-export" onclick="exportCSV()" disabled>⬇ Export CSV</button>
         </div>
       </div>
 
@@ -236,6 +236,6 @@
     <p>© 2025 HydroMax Shop · ST0525 Database Systems CA1 · Admin Panel</p>
   </footer>
 
-  <script src="script.js"></script>
+  <script src="/admin/dashboard/salesOrderSummary/script.js"></script>
 </body>
 </html>
